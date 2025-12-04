@@ -1,0 +1,76 @@
+/* styles.css - простой стиль для минимального магазина */
+
+/* Базовые сбросы */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; font-family: Arial, sans-serif; color: #111; }
+
+/* Структура страницы */
+body {
+  background: #f7f7f7;
+  padding: 20px;
+}
+
+/* Заголовки */
+h1 { font-size: 28px; margin-bottom: 12px; }
+h2 { font-size: 20px; margin: 18px 0 10px; }
+h3 { font-size: 16px; margin: 6px 0; }
+
+/* Секция товаров */
+.products {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.product {
+  background: #fff;
+  border: 1px solid #ddd;
+  width: 220px;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+/* Изображение */
+.product .img {
+  width: 100%;
+  height: 120px;
+  background: #e9e9e9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  margin-bottom: 8px;
+  border-radius: 4px;
+}
+
+/* Кнопки */
+button {
+  cursor: pointer;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 4px;
+  background: #0b74de;
+  color: #fff;
+  font-size: 14px;
+}
+
+button:hover { opacity: 0.95; }
+
+/* Корзина */
+#cart {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 6px;
+  max-width: 520px;
+}
+
+#cartItems { margin-bottom: 8px; color: #333; }
+#total { font-weight: 700; }
+
+/* Адаптив */
+@media (max-width: 540px) {
+  .products { flex-direction: column; gap: 10px; }
+  .product { width: 100%; }
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>Простой магазин (без CSS)</title>
+</head>
+<body>
+
+<h1>Мой магазин</h1>
+
+<h2>Товары</h2>
+
+<div>
+  <div>
+    <div>Картинка 1</div>
+    <h3>Товар 1</h3>
+    <p>Цена: 1000 ₸</p>
+    <button onclick="addToCart('Товар 1', 1000)">В корзину</button>
+  </div>
+
+  <div>
+    <div>Картинка 2</div>
+    <h3>Товар 2</h3>
+    <p>Цена: 2000 ₸</p>
+    <button onclick="addToCart('Товар 2', 2000)">В корзину</button>
+  </div>
+
+  <div>
+    <div>Картинка 3</div>
+    <h3>Товар 3</h3>
+    <p>Цена: 1500 ₸</p>
+    <button onclick="addToCart('Товар 3', 1500)">В корзину</button>
+  </div>
+</div>
+
+<hr>
+
+<h2>Корзина</h2>
+<div id="cartItems">Пусто</div>
+<p>Итого: <span id="total">0</span> ₸</p>
+
+<script>
+  // Минимальная логика корзины (без сохранения)
+  var total = 0;
+  var cartText = '';
+
+  function addToCart(name, price) {
+    cartText += name + ' - ' + price + ' ₸' + '<br>';
+    total += price;
+    document.getElementById('cartItems').innerHTML = cartText;
+    document.getElementById('total').innerText = total;
+  }
+</script>
+
+</body>
+</html>
